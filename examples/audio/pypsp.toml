@@ -1,0 +1,9 @@
+[project]
+name = "audio"
+title = "Audio Test"
+version = "01.00"
+entry = "main.py"
+
+[build]
+firmware = "600"
+large_memory = false

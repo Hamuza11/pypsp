@@ -1,0 +1,1 @@
+MicroPython core vendored from f96cd97824d6b037593a27a8a39709ccb8df538b

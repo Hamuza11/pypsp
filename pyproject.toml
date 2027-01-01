@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pypsp"
+version = "0.1.0"
+description = "Python development framework for native PlayStation Portable homebrew"
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+authors = [{name = "PyPSP contributors"}]
+dependencies = []
+
+[project.optional-dependencies]
+images = ["Pillow>=9"]
+test = ["pytest>=7"]
+
+[project.scripts]
+pypsp = "pypsp.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["pypsp*"]
+exclude = ["tests*", "examples*"]
+
+[tool.setuptools.package-data]
+pypsp = ["device/pypsp/*.py", "templates/*"]

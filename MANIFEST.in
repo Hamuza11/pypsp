@@ -1,0 +1,7 @@
+include LICENSE
+include README.md
+recursive-include native/psp *
+recursive-include third_party/micropython *
+recursive-include tools *.py
+recursive-include pypsp/device/pypsp *.py
+global-exclude __pycache__ *.py[cod]

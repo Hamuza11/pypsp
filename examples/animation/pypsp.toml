@@ -1,0 +1,9 @@
+[project]
+name = "animation"
+title = "Sprite Animation"
+version = "01.00"
+entry = "main.py"
+
+[build]
+firmware = "600"
+large_memory = false
